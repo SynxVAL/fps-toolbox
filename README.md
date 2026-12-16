@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/hayate-start.gif" alt="Hayate Startanimation" width="420">
+<img src="docs/logo.png" alt="Hayate Logo" width="128">
 
 # Hayate 疾風
 
@@ -15,6 +15,10 @@ Mehr FPS, weniger Input-Lag, keine Ruckler. Windows-Optimierung für Gamer, gema
 </div>
 
 ---
+
+<div align="center">
+<img src="docs/hayate-start.gif" alt="Hayate Startanimation" width="420">
+</div>
 
 ## Was ist Hayate?
 
