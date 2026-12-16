@@ -76,7 +76,6 @@ Jede Änderung wird vorher gesichert und lässt sich jederzeit mit einem Klick r
 
 **Vollversion kaufen:** In Hayate oben rechts auf **„Demo-Version"** klicken, dann auf **„Vollversion kaufen (PayPal)"**. Bei der Zahlung die angezeigte **Machine-ID** als Notiz angeben. Den Lizenzschlüssel bekommst du anschließend per Nachricht.
 
-👉 [paypal.me/gordej](https://www.paypal.com/paypalme/gordej)
 
 ## PC optimieren lassen
 
