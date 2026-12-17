@@ -6,7 +6,7 @@
 
 **Zero Stutter. Full Power.**
 
-Mehr FPS, weniger Input-Lag, keine Ruckler. Windows-Optimierung für Gamer, gemacht für Call of Duty, Counter-Strike 2 und alle anderen Spiele.
+Mehr FPS, weniger Input-Lag, keine Ruckler. Windows-Optimierung für Gamer.
 
 [![Download](https://img.shields.io/github/v/release/SynxVAL/fps-toolbox?label=Download&style=for-the-badge&color=22C55E)](https://github.com/SynxVAL/fps-toolbox/releases/latest)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0B0F19?style=for-the-badge&logo=windows)
